@@ -1,0 +1,31 @@
+# Create Aeronautics Update! - v2.7
+This update finally updates Create Aeronautics mod, removing some, updating essential mods and going for more stability!
+
+
+
+Changes and Fixes:
+
+- Updated NeoForge 21.1.249 to 21.1.259
+- Improved Performance
+- Updated Create Aeronautics and Sable to the latest versions
+- Enhanced Farmer's Delight cooking with Hands-On Delight
+- Enhanced Grass with a new Resource Pack
+- Removed MoreCulling, it was causing crashes with Sodium and Create Aeronautics mods
+
+
+Mods:
+
+- Updated Create Aeronautics, Sable, Sodium, Farmer's Delight, Reese's Sodium Options, Iris Shaders, Supplementaries, Moonlight Lib
+- Added Zakarum's Ore Control - Universal Ore Control
+- Added Hands-On Delight
+- Added Sodium Extra
+- Added Iris & Oculus Search
+- Removed Sodium/Embeddium Options API, Sodium Leaf Culling, MoreCulling
+
+
+Resource Packs:
+
+- Added Os' Colorful Grasses (Official)
+
+
+ALWAYS MAKE A BACKUP OF YOUR WORLD
