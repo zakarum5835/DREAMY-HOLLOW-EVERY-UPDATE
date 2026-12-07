@@ -4,6 +4,7 @@ This update introduces new content for this entire month, adds Christmas themed 
 Changes and Fixes:
 - Improved Performance
 - Updated Create: Aeronautics Questline
+- Temporarily replaced Vanilla songs with new Christmas Soundtracks
 - Introduced new themed furniture Christmas blocks
 - Introduced new themed Christmas Music Discs
 - Introduced new themed Christmas structures around the Overworld
