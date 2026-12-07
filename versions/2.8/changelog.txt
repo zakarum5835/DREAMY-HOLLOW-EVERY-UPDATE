@@ -1,0 +1,37 @@
+# Christmas Season Update! - v2.8
+This update introduces new content for this entire month, adds Christmas themed mod as well, following with few updates for Create and going for more stability without ruining the experience.
+
+Changes and Fixes:
+- Improved Performance
+- Updated Create: Aeronautics Questline
+- Introduced new themed furniture Christmas blocks
+- Introduced new themed Christmas Music Discs
+- Introduced new themed Christmas structures around the Overworld
+- Introduced a two new addons for Create
+- Introduced new addon for Farmer's Delight
+
+
+Mods:
+
+- Added Create: Wrapped
+- Added Create: New Age
+- Added Festive Delight - Christmas eve
+- Added Macaw's Holidays
+- Added ManyIdeas Christmas
+- Added Gingerbread houses
+- Added Christmas Music Discs
+
+
+Quests:
+
+- Festive Delight
+- Added Create: Wrapped
+- Added Create: New Age
+  
+
+Resource Packs:
+
+- Added Christmas Background Music
+
+
+ALWAYS MAKE A BACKUP OF YOUR WORLD
