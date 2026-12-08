@@ -14,8 +14,8 @@ Changes:
 Mods:
 
 - Added Let it Walk!
-- Added Feelix's Stagecoach <@315806307162521601>
-- Added JEI/EMI Optimizations <@315806307162521601>
+- Added Feelix's Stagecoach (IamFeelix)
+- Added JEI/EMI Optimizations (IamFeelix)
 
 
 ALWAYS MAKE A BACKUP OF YOUR WORLD
