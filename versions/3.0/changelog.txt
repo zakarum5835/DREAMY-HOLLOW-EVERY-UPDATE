@@ -1,0 +1,35 @@
+# Create Aeronautics Update! - v3.0
+This update introduces new Quality of Life mods for Create: Aeronautics, adding new Questlines and going for more stability.
+
+
+
+Changes and Fixes:
+
+- Stable Version, finally!
+- Introduced new Create mods
+- Introduced a new add-on for Hands-On Delight and MrCrayfish's Furniture Mod: Refurbished
+- Introduced new cute animals around the Overworld
+- Fixed Backpacks Quest
+- Fixed a quest in Cataclysm Questline
+
+
+Mods:
+
+- Updated Diegesis, Hands-On Delight
+- Added Adorable Hamster Pets
+- Added Hands-On Furniture
+- Added Create Aeronautics x Curios API Compat
+- Added Create Aeronautics: Claims 
+- Added Create Aeronautics: Throwable Rope Connector
+- Added Copycats+ aeronautics weight
+- Added Coasters: Engineered
+- Added Create: Coasters Simulated
+
+
+Quests:
+
+- Create: Coasters
+- Create: Enchantment Industry
+
+
+ALWAYS MAKE A BACKUP OF YOUR WORLD
