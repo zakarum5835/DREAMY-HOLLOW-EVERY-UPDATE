@@ -21,8 +21,8 @@ Changes and Fixes:
 
 Mods:
 
-- Updated Relics, Reliquified Artifacts, Mushroom Quest, ShatterLib | OctoLib
-- Removed Paradise Lost, Sinytra Connector, Disconnect Packet Fix, Reliquified L_Ender 's Cataclysm, Reliquified Twilight Forest, Unium, Particle Core, Fusion (Connected Textures), Chunk Sending
+- Updated Relics, Reliquified Artifacts, ShatterLib | OctoLib
+- Removed Paradise Lost, Sinytra Connector, Disconnect Packet Fix, Reliquified L_Ender 's Cataclysm, Reliquified Twilight Forest, Unium, Particle Core, Fusion (Connected Textures), Chunk Sending, Mushroom Quest
 
 
 Quests:
