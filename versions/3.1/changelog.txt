@@ -1,0 +1,33 @@
+# Bunch of Fixes! - v3.1
+Sorry if the latest patch has caused lots of issues upon joining the Modpack for the first time, this update fixes bunch of stuffs, it wasn't allow player to create their new worlds, modpack wasn't launching properly, Simply Swords crashes.
+For this update, I'd recommend to you to make a backup of your world to make sure it works fine, if not, create a new world. I'm sorry for that.
+
+
+
+Changes and Fixes:
+
+- It should be Stable
+- Improved Chunk generation, it should be more faster from now on
+- The Modpack itself, it should be more optimized from now on
+- Removed Sinytra Connector and mods that was using Forge APIs, more optimization
+- Fixed certain crashes with Mushroom Quest upon launching the modpack for the first time
+- Fixed certain crashes with Simply Swords weapons, specifically with Spears
+- Fixed unexpected crashes between Relics and Reliquified Artifacts mods while playing the modpack
+- Fixed Loading World Creation, there was a conflict between Disconnect Packet Fix and Connectivity
+- Fixed lag spikes while exploring chunks in every dimension, there was a conflict mod with ModernFix
+- Fixed some conflicts between Particle Core and Ars Nouveau particles
+- Fixed conflicts between Chunk Sending and Chunky
+
+
+Mods:
+
+- Updated Relics, Reliquified Artifacts, Mushroom Quest, ShatterLib | OctoLib
+- Removed Paradise Lost, Sinytra Connector, Disconnect Packet Fix, Reliquified L_Ender 's Cataclysm, Reliquified Twilight Forest, Unium, Particle Core, Fusion (Connected Textures), Chunk Sending
+
+
+Quests:
+
+- Removed Paradise Lost Questline, I'm sorry.
+
+
+ALWAYS MAKE A BACKUP OF YOUR WORLD
